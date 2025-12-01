@@ -1,0 +1,7 @@
+{
+  "name": "Remi - 失智症回憶陪伴助手",
+  "description": "一款專為失智症長輩設計的溫暖陪伴 App，透過家庭照片與 AI 驅動的對話幫助喚起回憶。包含供家人管理的「照護者模式」與適合長輩使用的簡易「陪伴模式」。",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
